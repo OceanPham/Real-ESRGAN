@@ -7,9 +7,9 @@ import cv2
 import numpy as np
 import requests
 import torch
-from basicsr.utils.download_util import load_file_from_url
 
 from realesrgan import RealESRGANer
+from realesrgan.download_util import load_file_from_url
 
 from .config import AppConfig
 from .model_zoo import MODEL_SPECS, normalize_model_name

@@ -5,8 +5,9 @@ import os
 import queue
 import threading
 import torch
-from basicsr.utils.download_util import load_file_from_url
 from torch.nn import functional as F
+
+from .download_util import load_file_from_url
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 

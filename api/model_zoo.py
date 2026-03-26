@@ -3,9 +3,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Callable
 
-from basicsr.archs.rrdbnet_arch import RRDBNet
-
 from realesrgan.archs.srvgg_arch import SRVGGNetCompact
+from realesrgan.archs.rrdbnet_arch import RRDBNet
 
 
 @dataclass(frozen=True)
